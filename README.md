@@ -1,5 +1,3 @@
-# README -- Flask Machine Learning Prediction Web App
-
 ## Project Title:
 
 **Traffic Flow Prediction Web Application using Flask**
